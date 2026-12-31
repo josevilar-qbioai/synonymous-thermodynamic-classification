@@ -16,7 +16,7 @@ First dedicated thermodynamic classifier for pathogenic synonymous variants. Syn
 
 This repository implements a 1D-CNN that classifies synonymous variants using **nearest-neighbor stacking free energy profiles** (SantaLucia 1998) — a biophysical signal that captures the thermodynamic context disrupted by the mutation.
 
-> **Patent:** EnergoRNA P202630522 (OEPM, April 2026). The method is patent-protected; this code is released under the MIT license for research purposes.
+> **Method:** a Spanish patent application (P202630522, OEPM, April 2026) was filed for this method and is not being pursued; the method is free to use. The code is released under the MIT license.
 
 ### Key results
 
@@ -120,7 +120,7 @@ python scripts/05_logo_validation.py --min-pathogenic 3
 
 ## Shared engine
 
-The thermodynamic engine (`core/energy.py`) implements SantaLucia (1998) unified nearest-neighbor parameters. The same code powers [EnergyFingerprint](https://github.com/josevilar-qbioai/energyfingerprint) for missense variant classification and [mRNA Stacking Analysis](https://github.com/josevilar-qbioai/mrna-stacking-analysis) for therapeutic mRNA optimization (patent P202630522, OEPM 2026).
+The thermodynamic engine (`core/energy.py`) implements SantaLucia (1998) unified nearest-neighbor parameters. The same code powers [EnergyFingerprint](https://github.com/josevilar-qbioai/energyfingerprint) for missense variant classification and [mRNA Stacking Analysis](https://github.com/josevilar-qbioai/mrna-stacking-analysis) for therapeutic mRNA optimization.
 
 ## Requirements
 
@@ -165,9 +165,9 @@ If you use this code or data, please cite:
 - [mRNA Stacking Analysis](https://github.com/josevilar-qbioai/mrna-stacking-analysis) — Nearest-neighbor ΔG as complementary dimension for mRNA codon optimization
 - SantaLucia (1998) — [doi:10.1073/pnas.95.4.1460](https://doi.org/10.1073/pnas.95.4.1460)
 
-## Patent notice
+## Method
 
-The nearest-neighbor stacking thermodynamic profiling method used in this work is protected under Spanish Patent Application **P202630522** ("Método de huella termodinámica del mRNA", OEPM 2026). The code in this repository is released under the MIT License for academic and research purposes. Commercial use of the patented method may require a license from the patent holder.
+A Spanish patent application covering the nearest-neighbor stacking thermodynamic profiling method (**P202630522**, "Método de huella termodinámica del mRNA", OEPM, April 2026) was filed and **is not being pursued**. The method therefore carries no patent restriction: it is free to use, commercial use included. The code in this repository is released under the MIT License.
 
 ## License
 

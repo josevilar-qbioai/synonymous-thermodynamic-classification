@@ -2,7 +2,7 @@
 EnergySignalCNN — Red neuronal convolucional 1D para clasificación
 de variantes genéticas a partir de perfiles energéticos multicanal.
 
-Arquitectura basada en la patente EnergoRNA P202630522 (reiv. 1-5):
+Arquitectura descrita en la solicitud P202630522 (reiv. 1-5), no proseguida:
   - Señal multicanal 1D (energía, GC, purinas, estructura)
   - Conv1D con batch normalization
   - Mecanismo de self-attention (reiv. 2)
